@@ -38,7 +38,7 @@
         font-weight: 700;
         letter-spacing: 0.2em;
         text-transform: uppercase;
-        font-size: clamp(1rem, 3vw, 1.3rem);
+        font-size: clamp(0.65rem, 3vw, 1.3rem);
         text-align: center;
         transform: rotate(-2deg);
         width: 105%;
@@ -66,7 +66,7 @@
       /* Title section */
       .title-section {
         border: 5px solid var(--fg);
-        padding: 3rem 3rem;
+        padding: 3rem;
         background: var(--bg);
       }
 
@@ -147,10 +147,53 @@
       }
 
       /* Mobile responsive */
-      @media (max-width: 600px) {
+      @media (max-width: 768px) {
+        main {
+          padding: 3rem 1.5rem;
+        }
+
+        .title-section {
+          padding: 2rem;
+          border-width: 4px;
+        }
+
+        .image-container {
+          border-width: 4px;
+        }
+
         .banner {
-          font-size: 20px;
-          padding: 1rem 0;
+          font-size: 0.7rem;
+          padding: 1.25rem 0;
+          letter-spacing: 0.15em;
+        }
+      }
+
+      @media (max-width: 480px) {
+        main {
+          padding: 2rem 1rem;
+        }
+
+        .title-section {
+          padding: 1.5rem;
+          border-width: 3px;
+        }
+
+        h1 {
+          letter-spacing: 0.1em;
+        }
+
+        .image-container {
+          border-width: 3px;
+        }
+
+        .contact-info div {
+          font-size: 1rem;
+        }
+
+        .banner {
+          font-size: 0.55rem;
+          letter-spacing: 0.1em;
+          padding: 0.75rem 0;
         }
       }
     </style>
@@ -196,6 +239,8 @@
     </main>
 
     <!-- Bottom Banner -->
-    <div class="banner banner-bottom">ENGINEERING SPEED INNOVATION</div>
+    <div class="banner banner-bottom">
+      MADE WITH LOVE AND INNOVATION FROM RIT DUBAI
+    </div>
   </body>
 </html>
