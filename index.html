@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Midnight Racing</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&family=Inter:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #0a0a0a;
+        --fg: #ffffff;
+        --accent: #00ff88;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: "IBM Plex Mono", monospace;
+        background: var(--bg);
+        color: var(--fg);
+        overflow-x: hidden;
+      }
+
+      /* Tilted banner */
+      .banner {
+        background: var(--fg);
+        color: var(--bg);
+        padding: 1.5rem 0;
+        font-weight: 700;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        font-size: clamp(1rem, 3vw, 1.3rem);
+        text-align: center;
+        transform: rotate(-2deg);
+        width: 105%;
+        margin-left: -2.5%;
+        margin-top: 0;
+        margin-bottom: 2rem;
+      }
+
+      .banner-bottom {
+        transform: rotate(2deg);
+        margin-top: 3rem;
+        margin-bottom: -1rem;
+      }
+
+      /* Main container */
+      main {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 4rem 2rem;
+        display: flex;
+        flex-direction: column;
+        gap: 4rem;
+      }
+
+      /* Title section */
+      .title-section {
+        border: 5px solid var(--fg);
+        padding: 3rem 3rem;
+        background: var(--bg);
+      }
+
+      h1 {
+        font-size: clamp(2.5rem, 10vw, 5rem);
+        font-weight: 700;
+        letter-spacing: 0.15em;
+        text-transform: uppercase;
+        line-height: 1;
+      }
+
+      /* Image container */
+      .image-container {
+        border: 6px solid var(--accent);
+        overflow: hidden;
+        position: relative;
+      }
+
+      .image-container img {
+        width: 100%;
+        height: auto;
+        display: block;
+      }
+
+      /* About section */
+      .about-section {
+        /*border: 5px solid var(--fg);*/
+        /*padding: 3rem 2rem;*/
+        background: var(--bg);
+      }
+
+      .about-section p {
+        font-family: "Inter", sans-serif;
+        font-size: clamp(1rem, 2.5vw, 1.2rem);
+        line-height: 1.8;
+        font-weight: 500;
+        /*letter-spacing: 0.02em;*/
+      }
+
+      /* Contact section */
+      .contact-section {
+        /*border: 5px solid var(--fg);
+        padding: 3rem 2rem;
+        background: var(--bg);*/
+      }
+
+      .contact-title {
+        font-size: 0.9rem;
+        font-weight: 700;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        margin-top: 2rem;
+        color: var(--accent);
+      }
+
+      .contact-info {
+        display: flex;
+        flex-direction: column;
+        gap: 0.75rem;
+        font-size: 1.1rem;
+        line-height: 1.6;
+        letter-spacing: 0.05em;
+      }
+
+      .contact-info div {
+        padding: 0.75rem 0;
+        text-transform: uppercase;
+      }
+
+      .contact-info a {
+        color: var(--fg);
+        text-decoration: none;
+        transition: color 0.2s;
+      }
+
+      .contact-info a:hover {
+        color: var(--accent);
+      }
+
+      /* Mobile responsive */
+      @media (max-width: 600px) {
+        .banner {
+          font-size: 20px;
+          padding: 1rem 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Top Banner -->
+    <div class="banner">RIT DUBAI FORMULA SAE RACING TEAM</div>
+
+    <main>
+      <!-- Title -->
+      <div class="title-section">
+        <h1>MIDNIGHT RACING</h1>
+      </div>
+
+      <!-- Main Image -->
+      <div class="image-container">
+        <img
+          src="car.jpg"
+          alt="Midnight Racing Formula SAE car chassis in workshop"
+        />
+      </div>
+
+      <!-- About Text -->
+      <div class="about-section">
+        <p>
+          Midnight Racing is RIT Dubai's Formula SAE team, driven by a shared
+          passion for engineering, speed, and innovation. Based in Dubai, we
+          design, build, and compete with a single-seat race car that reflects
+          our commitment to precision, teamwork, and pushing limits—on and off
+          the track.
+        </p>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="contact-section">
+        <div class="contact-info">
+          <p class="contact-title">Phone</p>
+          <div><a href="tel:+971567555455">+971567555455</a></div>
+          <p class="contact-title">Email</p>
+          <div><a href="mailto:lqy4191@g.rit.edu">lqy4191@g.rit.edu</a></div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Bottom Banner -->
+    <div class="banner banner-bottom">ENGINEERING SPEED INNOVATION</div>
+  </body>
+</html>
